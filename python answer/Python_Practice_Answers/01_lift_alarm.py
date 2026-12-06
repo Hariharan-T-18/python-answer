@@ -1,10 +1,6 @@
 cap = int(input())
 no = int(input())
-lt = []
-
-for i in range(no):
-    c = int(input())
-    lt.append(c)
+lt = list(map(int,input().split()))
 
 lift = 0
 inside = 0
